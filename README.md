@@ -215,13 +215,7 @@ The assessment asks for the **complete, unedited AI conversation history** in a 
 └── README.md
 ```
 
-## Next steps
 
-- [ ] Add genuine screenshots of discovery, bookings, and admin workflows.
-- [ ] Add the required original AI chat exports under `prompts/`.
-- [ ] Review current dependency audit findings before deployment.
-- [ ] Choose a hosting provider if a public demo is desired; this repository does not currently have a live deployment.
-- [ ] Keep commits and the AI-use reflection faithful to the work actually performed.
 
 
 
