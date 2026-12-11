@@ -27,9 +27,7 @@ This project was built as a full-stack assessment using React, TypeScript, Expre
 
 The interface is designed around the event itself: a warm editorial layout, oversized typography, photography, responsive event cards, and restrained motion. Search and filters stay close to the event list, and booking and account forms open in focused dialogs.
 
-> Screenshots are not included yet. Add genuine captures of the running application before submitting the assessment; do not use concept art or mockups as if they were screenshots.
 
-Suggested captures: `screenshots/discover.png`, `screenshots/my-tickets.png`, and `screenshots/admin-events.png`.
 
 ## What makes the booking flow dependable
 
