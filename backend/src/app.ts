@@ -47,7 +47,17 @@ function serializeBooking(booking: Booking & { event: Event }) {
 
 export function createApp(prisma: PrismaClient) {
   const app = express();
-  app.use(cors({ origin: process.env.CLIENT_ORIGIN || "http://localhost:5173" }));
+  const allowedOrigins = [
+  "http://localhost:5173",
+  "https://frontend-asp1tnafp-akvishwakramas-projects.vercel.app",
+];
+
+app.use(cors({
+  origin: allowedOrigins,
+  credentials: true,
+  methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+  allowedHeaders: ["Content-Type", "Authorization"],
+}));
   app.use(express.json({ limit: "1mb" }));
 
   const api = express.Router();
