@@ -7,6 +7,7 @@ Afterglow is an event discovery and ticket-booking application for people who wo
 This project was built as a full-stack assessment using React, TypeScript, Express, and PostgreSQL. The goal was to make the experience feel welcoming while treating the less visible parts of booking - access control, inventory, and cancellation - with equal care.
 
 Demo : [!AfterGlow Event Booking](https://afterglow-event-booking-afterglow-ticketing-frontend.netlify.app/)
+Video: [!Video clip](https://drive.google.com/file/d/16AD8anyjXzfKeVW4B4-JaDsd91CxFU5Z/view?usp=sharing)
 
 [![CI](https://github.com/AKVishwakrama/afterglow-event-booking/actions/workflows/ci.yml/badge.svg)](https://github.com/AKVishwakrama/afterglow-event-booking/actions/workflows/ci.yml)
 ![React](https://img.shields.io/badge/React-18-149eca?logo=react&logoColor=white)
