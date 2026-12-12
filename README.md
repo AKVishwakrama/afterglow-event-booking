@@ -1,4 +1,4 @@
-﻿# Afterglow
+﻿# Afterglow Event Ticket Booking PLatfrom
 
 ### Find your next moment.
 
@@ -216,7 +216,5 @@ The assessment asks for the **complete, unedited AI conversation history** in a 
 └── README.md
 ```
 
-
-
-
+Thank you
 
